@@ -7,6 +7,7 @@ I'm a full-stack developer building scalable Java and Spring Boot backends with 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/23-kartikey)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-indol-three-64.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaarrttiikkeey@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/23-kartikey)
 
 [![GitHub followers](https://img.shields.io/github/followers/23-kartikey?style=for-the-badge&logo=github&label=Follow&color=181717)](https://github.com/23-kartikey)
 
