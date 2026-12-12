@@ -112,9 +112,11 @@ MySQL • PostgreSQL • MongoDB • Redis
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=23-kartikey&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://vercel.app" alt="Kartikey's GitHub Stats" />
   <br/>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=23-kartikey&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+  <img src="https://vercel.app" alt="Top Languages" height="160"/>
+  <br/>
+  <img src="https://demolab.com" alt="GitHub Streak" />
 </p>
 
 ---
