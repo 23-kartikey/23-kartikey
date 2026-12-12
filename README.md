@@ -89,7 +89,7 @@ I'm a full-stack developer building scalable Java and Spring Boot backends with 
 ### 🏅 leetcode
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/kaarrttiikkeey?theme=dark&font=Montserrat&border=0" />
+  <img src="https://leetcard.jacoblin.cool/23-kartikey?theme=dark&font=Montserrat&border=0" />
 </p>
 
 ---
