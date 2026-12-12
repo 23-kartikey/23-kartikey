@@ -1,153 +1,112 @@
-<h1 align="center">Kartikey Chauhan</h1>
+<div align="center">
+
+# Kartikey Chauhan
+
+I'm a full-stack developer building scalable Java and Spring Boot backends with React frontends.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/23-kartikey)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-indol-three-64.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaarrttiikkeey@gmail.com)
+
+[![GitHub followers](https://img.shields.io/github/followers/23-kartikey?style=for-the-badge&logo=github&label=Follow&color=181717)](https://github.com/23-kartikey)
+
+</div>
+
+---
+
+### 🔷 current work
+
+- **Final-year B.Tech CSE student at Sharda University** (Cyber Security and Forensics, in association with Microsoft), graduating 2027.
+- Building backend systems with strong fundamentals in DSA, OOP and DBMS.
+
+---
+
+### 🔷 track record
+
+- **Java Full Stack Intern at Flamy** (Aug – Nov 2026): improved a client's website speed by **28%** by fine-tuning garbage collection (GC) settings, helped optimize other client sites, and redesigned web pages for better UX.
+- Built a full-stack website for a real school, **The Blooming Kids**.
+- **1000+ commits** across personal and real-world projects.
+
+---
+
+### 🏆 wins
+
+- **Runner-up** at the AI hackathon organized by Armor IQ (GFG Office, Noida).
+- **400+ LeetCode problems solved**, contest rating 1480.
+
+---
+
+### 🔷 projects
+
+- **The Blooming Kids School Website** is a full-stack site for a real school, built with Spring Boot, React, PostgreSQL and Docker. It has a normalized schema, layered REST APIs and a containerized setup.
+- **Social Guardrails API** is a backend that enforces strict constraints on user and bot interactions (likes, comments, replies). It uses Redis atomic operations (`INCR`, `SET NX EX`) for concurrency-safe rate limiting and cooldowns, depth-limited comment threading, and batched notifications, with PostgreSQL for persistence.
+- **AffectTrace** is an AI mood tracker built with Spring Boot, React and MySQL. It generates insights with the Gemini API and is secured with JWT auth and role-based access control.
+
+[Browse all public repositories](https://github.com/23-kartikey?tab=repositories)
+
+---
+
+### 🔷 currently exploring
+
+- **Microservices** and designing data-intensive applications
+- **Data warehousing** and data pipelines
+- **Cyber security** fundamentals for secure backend design
+
+---
+
+### 🔷 tech stack
+
+`Java` `Python` `JavaScript` `TypeScript` `SQL`
+`React` `HTML` `CSS`
+`Spring Boot` `Spring Security` `REST APIs` `JWT`
+`MySQL` `PostgreSQL` `Redis`
+`Git` `GitHub` `Maven` `Docker` `Postman`
+
+---
+
+### 📊 stats
+
+<div align="center">
+
+<a href="https://github.com/23-kartikey">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=23-kartikey&theme=tokyonight" height="180" />
+</a>
+<a href="https://github.com/23-kartikey">
+  <img src="https://streak-stats.demolab.com/?user=23-kartikey&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" height="180" />
+</a>
+
+</div>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=23-kartikey&theme=tokyonight" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=23-kartikey&theme=tokyonight" height="180" />
+
+</div>
+
+---
+
+### 🏅 leetcode
 
 <p align="center">
-  <b>Backend-Focused Full-Stack Developer | Spring Boot | Scalable Systems | AI Integrations</b>
-</p>
-
-<p align="center">
-  <a href="https://portfolio-indol-three-64.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="mailto:kaarrttiikkeey@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail">
-  </a>
-  <a href="https://www.linkedin.com/in/23-kartikey">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin">
-  </a>
-  <a href="https://github.com/23-kartikey">
-    <img src="https://img.shields.io/badge/GitHub-Link-black?style=for-the-badge&logo=github">
-  </a>
+  <img src="https://leetcard.jacoblin.cool/kaarrttiikkeey?theme=dark&font=Montserrat&border=0" />
 </p>
 
 ---
 
-## 🧠 About Me
+### 💼 work with me
 
-I design and build **backend-heavy, production-oriented systems** using:
+I'm open to **internships and full-time roles** in Java backend and full-stack development.
 
-- ☕ **Spring Boot (REST APIs, Security, JPA)**
-- ⚛️ **React + TypeScript (clean, functional UI)**
-- 🗄️ **Relational & NoSQL databases**
+<div align="center">
 
-### Core Strengths
+[![Let's Talk](https://img.shields.io/badge/Let's_Talk-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/23-kartikey)
+[![See My Work](https://img.shields.io/badge/See_My_Work-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-indol-three-64.vercel.app/)
 
-- 🧱 Backend architecture (layered design, clean separation of concerns)
-- 🔐 Authentication & security (JWT, role-based access control)
-- ⚙️ Building scalable APIs and system workflows
-- 🤖 Integrating AI APIs into real-world applications
+</div>
 
 ---
 
-## 🚀 Featured Projects
-
-### ⚙️ Social Guardrails API  
-**Concurrency-Controlled Interaction System**
-
-- Built a system enforcing **strict constraints on likes, comments, and bot interactions**
-- Used **Redis for atomic operations (INCR, SET NX EX)** to ensure concurrency safety
-- Implemented:
-  - Rate limiting (bot interaction caps)
-  - Cooldown enforcement between bot-user interactions
-  - Comment depth constraints
-- Designed **notification batching system** using Redis lists + scheduler
-- Architecture:
-  - Redis → real-time validation & concurrency control  
-  - PostgreSQL → persistent storage  
-  - Stateless backend  
-
-🔗 https://github.com/23-kartikey/social-guardrails-api
-
----
-
-### 🧠 Gemini Orbit  
-**AI Knowledge Graph System**
-
-- Designed a system to transform unstructured input into **interactive knowledge graphs**
-- Built with:
-  - React + Three.js (graph visualization)
-  - Spring Boot backend (API orchestration)
-  - Gemini API (AI processing layer)
-- Focus:
-  - Handling async AI responses
-  - Structuring graph data for visualization
-  - Full-stack deployment (Docker + Vercel)
-
-🔗 https://github.com/23-kartikey/gemini-orbit-ai-backend
-
----
-
-### 🌮 Taco Cloud *(In Progress)*  
-**Spring MVC Application**
-
-- Implementing **end-to-end MVC architecture**
-- Features:
-  - Order management system
-  - Backend-driven rendering
-  - Authentication + session handling
-- Focus: understanding **Spring internals & request lifecycle**
-
-🔗 https://github.com/23-kartikey/taco-cloud
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-Java • TypeScript • JavaScript • Python • C
-
-### ⚙️ Backend
-Spring Boot • Spring Security • JPA/Hibernate • REST APIs
-
-### 🎨 Frontend
-React • Tailwind CSS • Three.js
-
-### 🗄️ Databases
-MySQL • PostgreSQL • MongoDB • Redis
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://vercel.app" alt="Kartikey's GitHub Stats" />
-  <br/>
-  <img src="https://vercel.app" alt="Top Languages" height="160"/>
-  <br/>
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</p>
-
----
-
-## 🎯 Current Focus
-
-- 🧠 System Design (scalability, distributed systems basics)
-- ⚡ Building production-grade backend systems
-- 🔄 Learning caching & async processing (Redis, queues)
-- 🤖 AI-powered application workflows
-
----
-
-## 🌐 Portfolio
-
-<p>
-  <a href="https://portfolio-indol-three-64.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Visit%20Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 📬 Contact
-
-📧 [kaarrttiikkeey@gmail.com](mailto:kaarrttiikkeey@gmail.com)  
-🔗 LinkedIn: https://www.linkedin.com/in/23-kartikey  
-
----
-
-<p align="center">
-  <b>“Program testing can be used to show the presence of bugs, but never to show their absence.”</b><br>
-  <i>— Edsger W. Dijkstra</i>
-</p>
+<div align="center">
+  <sub>building in public as <a href="https://github.com/23-kartikey">@23-kartikey</a> · star a repo if it helped you ⭐</sub>
+</div>
